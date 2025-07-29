@@ -1,7 +1,6 @@
 import { Animated } from 'react-native';
 import React, { useRef } from 'react';
 import PushDownAlert from './PushDownAlert';
-import { SafeAreaProvider } from 'react-native-safe-area-context';
 import type { PushDownAlertPortalProps, AlertQueueBehaviour } from './types';
 
 // Default configuration values
@@ -37,7 +36,7 @@ const PushDownAlertPortal: React.FC<PushDownAlertPortalProps> = ({
   };
 
   return (
-    <SafeAreaProvider>
+    <>
       <PushDownAlert {...{ goDown, goUp, config: mergedConfig }} />
       <Animated.View
         style={{
@@ -47,7 +46,7 @@ const PushDownAlertPortal: React.FC<PushDownAlertPortalProps> = ({
       >
         {children}
       </Animated.View>
-    </SafeAreaProvider>
+    </>
   );
 };
 
