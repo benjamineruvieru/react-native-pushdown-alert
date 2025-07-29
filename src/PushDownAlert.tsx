@@ -12,7 +12,7 @@ import {
 } from 'react-native';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Colors, SCREEN_WIDTH } from './constants';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useSafeAreaInsets } from './helper_functions';
 import Queue from './Queue';
 import type { OpenAlertData, AlertData, PushDownAlertProps } from './types';
 
