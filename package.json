@@ -64,12 +64,12 @@
     "type": "git",
     "url": "git+https://github.com/benjamineruvieru/react-native-pushdown-alert.git"
   },
-  "author": "Benjamin <benjamineruvieru@gmail.com> (https://github.com/benjamineruvieru)",
+  "author": "Benjamin Eruvieru <benjamineruvieru@gmail.com> (https://github.com/benjamineruvieru)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/benjamineruvieru/react-native-pushdown-alert/issues"
   },
-  "homepage": "https://docs.benjamineruvieru.com/docs/react-native-pushdown-alert",
+  "homepage": "https://docs.benjamineruvieru.com.ng/docs/react-native-pushdown-alert",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
