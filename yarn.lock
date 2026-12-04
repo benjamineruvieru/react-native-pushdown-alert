@@ -11819,7 +11819,6 @@ __metadata:
     react: 18.3.1
     react-native: 0.76.7
     react-native-builder-bob: ^0.36.0
-    react-native-safe-area-context: ^5.2.0
     release-it: ^17.10.0
     typescript: ^5.2.2
   peerDependencies:
@@ -11828,16 +11827,6 @@ __metadata:
     react-native-svg: "*"
   languageName: unknown
   linkType: soft
-
-"react-native-safe-area-context@npm:^5.2.0":
-  version: 5.2.0
-  resolution: "react-native-safe-area-context@npm:5.2.0"
-  peerDependencies:
-    react: "*"
-    react-native: "*"
-  checksum: 88d4267b49dde42de1e4d277a4cc07b94afc05c0704ac75db62a8a79da2965e826c6444c0dd0149355b761c64cce7a8cb7e04f6555ed9e3dac069a23efd3f061
-  languageName: node
-  linkType: hard
 
 "react-native-web@npm:~0.19.13":
   version: 0.19.13
